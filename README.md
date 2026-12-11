@@ -1,2 +1,2 @@
-Project Name: Smart Retail RDBMS
+Project Name: Smart Retail RDBMS |
 Developed By: Anu Priya
